@@ -1,0 +1,149 @@
+{
+  "edition": "Dezember 2026",
+  "report_date": "2026-12-01",
+  "methodology": "Erweiterte Websuche über Biotech-, Regulierungs- und Venture-Quellen mit Fokus auf überprüfbare Frühsignale: Studienregister (ClinicalTrials.gov), Peer-Review-Paper und Preprints, Finanzierungs- und Lizenzdeals sowie feste EU-Regulierungsfristen. Themen aus dem Oktober-Report (IVG, epigenetische Reprogrammierung, Post-GPU-Chips, Organoid-Computing, Agenten-Identität) wurden bewusst ausgeschlossen; Themen mit bereits breiter Publikumsmedien-Welle (z. B. Ultraschall-BCI à la Merge Labs) wurden verworfen.",
+  "trends": [
+    {
+      "rank": 1,
+      "name": "Thymus-Regeneration als Immun-Verjüngung",
+      "category": "Gesundheit",
+      "core_thesis": "Der Thymus schrumpft ab der Pubertät und mit ihm die Neubildung von T-Zellen — ihn medikamentös oder zellbasiert zu regenerieren, wäre ein konkreter, messbarer Hebel gegen Immunalterung, Infektanfälligkeit und schwache Impfantworten.",
+      "why_now": "Im Juli 2026 übernahm United Therapeutics das Startup Thymmune für 140 Mio. USD, obwohl dessen Kandidat THY-100 (bildet im Tier einen 'Neo-Thymus') noch präklinisch ist. Im August 2026 lizenzierte Tolerance Bio für bis zu 260 Mio. USD Meilensteine das IL-7-Fusionsprotein efineptakin alfa (NT-I7) von NeoImmuneTech und plant direkt eine Phase-2-Studie zu Thymusfunktion und Immunrekonstitution. Tolerance Bio hatte 2024 eine Seed-Runde von rund 20 Mio. USD abgeschlossen und laut SEC-Form-D im Juni 2026 weitere ~15 Mio. USD eingesammelt. Damit gibt es erstmals ein klinikreifes Asset plus eine Big-Biotech-Übernahme in einem Feld, das bisher fast nur akademisch war.",
+      "why_still_early": "Erste Indikationen sind seltene Erkrankungen (angeborene Athymie, Immunrekonstitution nach Chemo/Transplantation), die 'Longevity'-Erzählung ist in Publikumsmedien noch nicht angekommen. Es fehlen Humandaten, die eine Verjüngung der T-Zell-Neubildung bei Gesunden zeigen.",
+      "market_potential": "Einstieg über Orphan-Indikationen und Stammzelltransplantation (mehrere hundert Mio. USD), Hebel über Onkologie-Supportive-Care und Immunrekonstitution bei Älteren; Big-Pharma-Deals in Höhe von 140-260 Mio. USD schon in der präklinischen/Phase-2-Phase zeigen, dass ein Markt >500 Mio. EUR bis 2031 realistisch ist.",
+      "timeframe": "2026-2031",
+      "early_signals": [
+        "United Therapeutics übernimmt Thymmune für 140 Mio. USD (Juli 2026), Lead THY-100 präklinisch",
+        "Tolerance Bio lizenziert NT-I7 von NeoImmuneTech: bis zu 260 Mio. USD Meilensteine + Royalties, Phase-2 geplant (Aug. 2026)",
+        "Tolerance Bio: ~20 Mio. USD Seed (Dez. 2024) + ~15 Mio. USD laut Form D (Juni 2026)"
+      ],
+      "investment_angles": [
+        {"thesis": "Plattform-Biotechs mit Thymus-Zelltherapie oder thymotropen Proteinen", "examples": "Tolerance Bio, NeoImmuneTech (KOSDAQ), United Therapeutics (NASDAQ: UTHR)"},
+        {"thesis": "Diagnostik für Thymus-Output (TREC-Assays, T-Zell-Repertoire-Sequenzierung) als Biomarker-Infrastruktur", "examples": "Adaptive Biotechnologies, TREC-Assay-Anbieter aus dem Neugeborenen-Screening"}
+      ],
+      "novelty_score": 88,
+      "growth_score": 82,
+      "main_risk": "IL-7-/Wachstumsfaktor-Ansätze könnten Autoimmunität oder Lymphom-Risiken erhöhen und die Ausweitung auf gesunde Ältere regulatorisch blockieren.",
+      "sources": [
+        {"label": "Fierce Biotech: Tolerance Bio $260M-Deal für NT-I7", "url": "https://www.fiercebiotech.com/biotech/tolerance-bio-jumps-phase-2-260m-deal-thymus-targeting-fusion-protein"},
+        {"label": "Fierce Biotech: United Therapeutics kauft Thymmune für $140M", "url": "https://www.fiercebiotech.com/biotech/united-therapeutics-pays-140m-thymic-cell-therapy-startup"},
+        {"label": "Longevity.Technology: Tolerance Bio Launch", "url": "https://longevity.technology/news/tolerance-bio-launches-to-boost-human-healthspan-via-the-thymus/"},
+        {"label": "EDAILY: NT-I7 in der Thymus-Regenerations-Pipeline", "url": "https://en.edaily.co.kr/news/eda202610075425/"}
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Ovarielle Langlebigkeit: Menopause verzögern",
+      "category": "Familie",
+      "core_thesis": "Die Eierstöcke altern etwa doppelt so schnell wie der Rest des Körpers — Medikamente, die den Follikelverlust bremsen, würden Fruchtbarkeitsfenster verlängern und die gesundheitlichen Folgen der Menopause (Herz, Knochen, Gehirn) hinausschieben.",
+      "why_now": "Die randomisierte, placebokontrollierte Columbia-Pilotstudie VIBRANT (NCT05836025, 5 mg Rapamycin wöchentlich über 12 Wochen, Frauen Mitte 30 bis Mitte 40) hat am 18.11.2026 Ergebnisse auf ClinicalTrials.gov veröffentlicht; Vorab-Daten deuteten auf rund 20 % langsameren Follikelverlust hin, eine Multicenter-Folgestudie mit ~1.000 Frauen ist geplant. Parallel hat Granata Bio das Ovarial-Longevity-Startup Oviva Therapeutics übernommen, dessen rekombinantes AMH (OVI-586) zunächst in der IVF eingesetzt werden soll. Präklinische Daten (Aging Cell) zeigen, dass kurzzeitige mTOR-Hemmung die ovarielle Lebensspanne bei Mäusen verlängert.",
+      "why_still_early": "Bislang nur Pilotdaten mit 50 Teilnehmerinnen und Surrogat-Endpunkten (AMH, Follikelzahl); kein zugelassenes Produkt und keine Regulierungsdefinition von 'ovarieller Alterung' als Indikation. Das Thema taucht erst vereinzelt in Wissenschaftsressorts auf, nicht als Investment-Narrativ.",
+      "market_potential": "Adressierbar sind zunächst ~3 Mio. IVF-Zyklen/Jahr weltweit (Ovarial-Response-Verbesserung) und später präventive Langzeittherapie für Frauen ab 35 — schon eine Nischen-Indikation in der IVF trägt >500 Mio. EUR; ein präventives Produkt läge im Milliardenbereich.",
+      "timeframe": "2026-2031",
+      "early_signals": [
+        "Columbia VIBRANT (NCT05836025): Ergebnisse am 18.11.2026 auf ClinicalTrials.gov gepostet",
+        "Pilot: ~20 % langsamerer Follikelverlust (vorläufig, nicht peer-reviewed); Folgestudie mit ~1.000 Frauen geplant",
+        "Granata Bio übernimmt Oviva Therapeutics (AMH-Analogon OVI-586, zunächst für IVF)"
+      ],
+      "investment_angles": [
+        {"thesis": "Biotechs mit ovar-spezifischen Wirkstoffen (AMH-Analoga, mTOR-Modulatoren, Follikel-Ruhehalter)", "examples": "Granata Bio/Oviva, Gameto"},
+        {"thesis": "Fertility-Clinic-Ketten und Diagnostik für ovarielle Reserve (AMH-Tests) als Distributionskanal", "examples": "IVI-RMA, Kinderwunschzentren-Gruppen in DACH, AMH-Point-of-Care-Diagnostik"}
+      ],
+      "novelty_score": 80,
+      "growth_score": 85,
+      "main_risk": "Größere Studien könnten den Effekt nicht bestätigen oder Langzeit-Immunsuppression durch Rapamycin als inakzeptabel für Gesunde einstufen.",
+      "sources": [
+        {"label": "ClinicalTrials.gov: Effect of Rapamycin in Ovarian Aging (NCT05836025)", "url": "https://clinicaltrials.gov/study/NCT05836025"},
+        {"label": "NewYork-Presbyterian: Pilotstudie zu wöchentlicher Pille gegen ovarielle Alterung", "url": "https://www.nyp.org/advances/article/womens-health/pilot-study-evaluates-weekly-pill-to-slow-ovarian-aging-delay-menopause"},
+        {"label": "Longevity.Technology: Granata Bio übernimmt Oviva", "url": "https://longevity.technology/news/granata-bio-acquires-ovarian-longevity-biotech-oviva-therapeutics/"},
+        {"label": "Aging Cell / PMC: Kurzzeit-Rapamycin verlängert ovarielle Lebensspanne (Maus)", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5506398/"}
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Virtual-Cell-Modelle für Perturbations-Vorhersage",
+      "category": "AI",
+      "core_thesis": "Foundation-Modelle, die vorhersagen, wie eine Zelle auf ein Medikament oder einen Gen-Knockout reagiert, könnten große Teile des Nasslabor-Screenings ersetzen — der 'AlphaFold-Moment' für Zellbiologie statt Proteinstruktur.",
+      "why_now": "Arc Institute veröffentlichte mit 'State' das erste Virtual-Cell-Modell (Cell, 2025), trainiert auf ~170 Mio. beobachteten und >100 Mio. perturbierten Zellen; auf dem Tahoe-100M-Benchmark verdoppelte es die Genauigkeit bei differentiell exprimierten Genen. Im Januar 2026 starteten Tahoe Therapeutics, Arc und Biohub die Erzeugung des bisher größten Perturbations-Datensatzes (Ziel: >1 Mrd. Einzelzell-Datenpunkte); Tahoe hatte 2025 30 Mio. USD eingesammelt. Erste Methodenkritik (arXiv 2611.01604, Nov. 2026) zu Batch-Effekten im Tahoe-100M zeigt, dass sich eine echte Fachcommunity mit Benchmarks und Gegenbenchmarks formiert.",
+      "why_still_early": "Die Modelle sind bislang nur für nicht-kommerzielle Nutzung offen und generalisieren schlecht auf unbekannte Zelltypen; es gibt noch keinen Wirkstoff, der nachweislich durch ein Virtual-Cell-Modell gefunden wurde. Wahrnehmung beschränkt sich auf Biotech-Fachpresse.",
+      "market_potential": "Pharma gibt jährlich zweistellige Mrd. USD für präklinisches Screening aus; schon wenige Prozent Substitution plus Datengenerierungs-Dienstleistungen (Perturb-seq at scale) ergeben >500 Mio. EUR Marktvolumen bis 2031.",
+      "timeframe": "2026-2030",
+      "early_signals": [
+        "Arc Institute 'State' (Juni 2025, Cell): 270 Mio. Zellen Trainingsdaten, 2x Genauigkeit bei DE-Genen",
+        "Tahoe/Arc/Biohub-Partnerschaft (Jan. 2026) für >1 Mrd. Einzelzell-Perturbationsdaten",
+        "Tahoe Therapeutics: 30 Mio. USD Finanzierung (Aug. 2025); kritisches Methoden-Preprint arXiv 2611.01604 (Nov. 2026)"
+      ],
+      "investment_angles": [
+        {"thesis": "Daten-Fabriken für Einzelzell-Perturbationsdaten als 'Picks & Shovels'", "examples": "Tahoe Therapeutics, Parse Biosciences, 10x Genomics (NASDAQ: TXG), Scale Biosciences"},
+        {"thesis": "AI-first Biotechs, die Virtual-Cell-Vorhersagen direkt in eigene Pipelines übersetzen", "examples": "Tahoe Therapeutics, Recursion (NASDAQ: RXRX), Noetik"}
+      ],
+      "novelty_score": 75,
+      "growth_score": 88,
+      "main_risk": "Wenn Modelle über Benchmark-Artefakte (Batch-/Well-Effekte) nicht hinauskommen, bleibt der Nutzen für echte Wirkstofffindung aus und das Feld kühlt ab.",
+      "sources": [
+        {"label": "Arc Institute: Virtual cell model State", "url": "https://arcinstitute.org/news/virtual-cell-model-state"},
+        {"label": "Arc Institute: Virtual Cell Initiative", "url": "https://arcinstitute.org/virtual-cell-initiative"},
+        {"label": "Tahoe/Arc/Biohub-Partnerschaft", "url": "https://www.tahoebio.ai/news/tahoe-arc-and-biohub-partnership"},
+        {"label": "Forbes: Tahoe Therapeutics raises $30M", "url": "https://www.forbes.com/sites/alexknapp/2025/08/11/biotech-startup-tahoe-therapeutics-raised-30-million-to-build-ai-models-of-living-cells/"},
+        {"label": "arXiv 2611.01604: Well-Effekte im Tahoe-100M-Screen", "url": "https://arxiv.org/pdf/2611.01604"}
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Vaginale Lactobacillus-Therapeutika für IVF & Frühgeburt",
+      "category": "Familie",
+      "core_thesis": "Lebende Bakterienpräparate (Live Biotherapeutic Products), die ein gestörtes Vaginalmikrobiom gezielt mit L. crispatus wiederherstellen, könnten Einnistungsversagen bei IVF und Frühgeburten senken — ein hochspezialisiertes, aber klinisch messbares Nischenfeld (Pflicht-Slot 'Nische').",
+      "why_now": "Das dänische Startup Freya Biosciences meldete im April 2026 positive Phase-1-Daten für FB301 (FDA-IND und deutsche CTA erteilt) und führt nun eine randomisierte Phase-2-Studie (NCT07453069) bei Frauen mit gescheitertem Embryotransfer und Dysbiose durch; die Series A wurde 2026 inkl. Gates Foundation und EIFO auf ~50 Mio. USD aufgestockt. Parallel läuft die von March of Dimes finanzierte Phase-2b-Studie FLIP-2 (Imperial College London) mit LACTIN-V zur Frühgeburtsprävention, und die Gates-finanzierte VIBRANT-Phase-1 zeigte auf medRxiv (2025) die Machbarkeit multi-strain L.-crispatus-Präparate.",
+      "why_still_early": "Bisher keine zugelassenen LBPs in diesem Indikationsgebiet und keine Phase-2-Wirksamkeitsdaten; das Thema ist selbst in der Femtech-Szene kaum bekannt. Herstellung, Strangstabilität und regulatorische Pfade für vaginale LBPs sind noch ungeklärt.",
+      "market_potential": "~3 Mio. IVF-Zyklen und ~13 Mio. Frühgeburten jährlich weltweit; bei Erfolg wird ein Add-on pro IVF-Zyklus (Preis 300-1.000 EUR) plus BV-Therapie (rezidivierende bakterielle Vaginose, Millionen Patientinnen) leicht >500 Mio. EUR erreichen.",
+      "timeframe": "2027-2031",
+      "early_signals": [
+        "Freya Biosciences FB301: positive Phase 1 (16.04.2026), Phase 2 NCT07453069 läuft",
+        "Freya Series A auf ~50 Mio. USD erweitert (u. a. 10,4 Mio. USD Gates Foundation, EIFO)",
+        "FLIP-2-Studie (Imperial College, March of Dimes >10 Mio. USD) mit LACTIN-V zur Frühgeburtsprävention"
+      ],
+      "investment_angles": [
+        {"thesis": "Frühphasen-Biotechs mit vaginalen LBPs für ART und Schwangerschaft", "examples": "Freya Biosciences (DK), Osel Inc. (LACTIN-V)"},
+        {"thesis": "Mikrobiom-Diagnostik vor IVF als Screening- und Companion-Diagnostik", "examples": "Kinderwunschzentren-Ketten, Anbieter von Vaginalmikrobiom-Tests (z. B. Evvy, Juno Bio)"}
+      ],
+      "novelty_score": 90,
+      "growth_score": 70,
+      "main_risk": "Phase-2-Daten könnten keinen signifikanten Effekt auf Schwangerschaftsraten zeigen — dann bleibt das Feld eine Nischen-Supplementierung ohne Erstattung.",
+      "sources": [
+        {"label": "Freya Biosciences: positive Phase-1-Daten FB301", "url": "https://freyabiosciences.com/freya-biosciences-announces-positive-phase-1-first-in-human-data-with-fb301-for-ivf-related-embryo-implantation-failure/"},
+        {"label": "ClinicalTrials.gov: NCT07453069 (FB301 Phase 2)", "url": "https://clinicaltrials.gov/study/NCT07453069"},
+        {"label": "BioWorld: Freya adds $11.8M", "url": "https://www.bioworld.com/articles/714622-freya-adds-118m-for-microbial-immunotherapies-in-womens-health?v=preview"},
+        {"label": "March of Dimes: FLIP-2-Studie", "url": "https://www2.marchofdimes.org/about/news/march-dimes-initiates-landmark-preterm-birth-clinical-trial"},
+        {"label": "medRxiv: VIBRANT Phase 1 vaginale LBPs", "url": "https://www.medrxiv.org/content/10.1101/2025.09.18.25336053.full.pdf"}
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Batteriepass als DPP-Dateninfrastruktur",
+      "category": "B2B",
+      "core_thesis": "Ab 18. Februar 2027 braucht jede in der EU verkaufte EV-, LMT- und Industriebatterie >2 kWh einen digitalen Batteriepass — der erste Pflicht-Rollout der EU-Digital-Product-Passport-Logik schafft einen neuen B2B-Markt für Lieferketten-Daten, Identitäts- und Compliance-Software (Pflicht-Slot B2B).",
+      "why_now": "Die Frist steht: Das Omnibus-IV-Paket verschob nur die Batterie-Sorgfaltspflichten auf 2027, nicht den Pass (Art. 77). Gleichzeitig hinken Unterbau-Rechtsakte (Datenzugriffsrechte) hinterher, und Hersteller haben nur noch rund zweieinhalb Monate — der Engpass verlagert sich auf Integratoren und Datenplattformen. Erste Finanzierungen zeigen Kapitalfluss: CeLLife (FI) sammelte im Juni 2026 4 Mio. EUR inkl. EIC für batteriepass-konforme Analytics, TWAICE erhielt 2026 24 Mio. EUR EIB-Venture-Debt, Minespider und MineHub bündeln seit März 2026 Mineral-Rückverfolgbarkeit für Batteriepässe. Textil-, Stahl- und Elektronik-DPPs unter der ESPR folgen ab 2027/28.",
+      "why_still_early": "Der Software-Markt ist 2026 noch klein (Schätzungen ~56 Mio. USD) und fragmentiert; es gibt keinen klaren Kategorie-Champion. In Wirtschaftsmedien gilt der DPP noch als Compliance-Fußnote, nicht als Investment-Thema.",
+      "market_potential": "Mit der Ausweitung auf Textilien, Elektronik, Stahl und Möbel unter der ESPR betrifft der DPP Milliarden Produkte; Software, Datenträger (QR/NFC), Prüf- und Registry-Dienste summieren sich bis 2031 realistisch auf >500 Mio. EUR jährlich in der EU.",
+      "timeframe": "2027-2030",
+      "early_signals": [
+        "Batteriepass-Pflicht ab 18.02.2027 bestätigt; Omnibus IV verschiebt nur Sorgfaltspflichten (EU-Kommission)",
+        "CeLLife: 4 Mio. EUR Post-Seed inkl. European Innovation Council (Juni 2026)",
+        "Minespider × MineHub DPP-Partnerschaft für kritische Minerale (März 2026)"
+      ],
+      "investment_angles": [
+        {"thesis": "DPP-Plattformen und Lieferketten-Datenintegratoren für Batterie, später Textil/Elektronik", "examples": "Circularise (NL), Minespider (DE), Spherity (DE), CeLLife (FI)"},
+        {"thesis": "Batterie-Analytics mit Gesundheits-/State-of-Health-Daten als Pflicht-Datenquelle des Passes", "examples": "TWAICE (DE), CeLLife, Batterie-Zellhersteller-Software-Teams"}
+      ],
+      "novelty_score": 65,
+      "growth_score": 75,
+      "main_risk": "Weitere Omnibus-Verschiebungen oder eine verwässerte Umsetzung könnten Zahlungsbereitschaft drücken, und große ERP-Anbieter (SAP, Siemens) könnten den Markt per Bundling absorbieren.",
+      "sources": [
+        {"label": "EU-Kommission: Digital Product Passport – Batteries", "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en"},
+        {"label": "Battery-Tech Network: Battery Passport vier Monate vor Pflicht", "url": "https://battery-tech.net/the-eu-battery-passport-belongs-to-whoever-finishes-the-battery-four-months-before-it-becomes-mandatory/"},
+        {"label": "Passper: Omnibus und ESPR-DPP", "url": "https://www.passper.eu/dpp-omnibus-proposal.html"},
+        {"label": "Mercom: CeLLife raises $4.6M", "url": "https://www.mercomindia.com/cellife-technologies-raises-4-6-million-to-scale-battery-analytics-platform"}
+      ]
+    }
+  ]
+}
