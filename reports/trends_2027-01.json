@@ -1,0 +1,172 @@
+{
+ "edition": "Januar 2027",
+ "report_date": "2027-01-01",
+ "methodology": "Erweiterte Websuche nach Frühsignalen aus Fachpublikationen, Preprints, Studienregistern, Firmenmeldungen und Finanzierungsrunden des Jahres 2026. Themen aus den Ausgaben Oktober und Dezember 2026 wurden ausgeschlossen, ebenso Felder mit bereits großer Kapital- oder Medienwelle (z. B. tabellarische Foundation-Modelle, formale Code-Verifikation). Einschränkung: Die Originalseiten ließen sich in diesem Lauf nicht direkt öffnen; die Angaben beruhen auf Suchauszügen dieser Quellen, nicht auf den Volltexten. Novelty- und Growth-Scores sowie als solche markierte Marktschätzungen sind eigene Einschätzungen.",
+ "trends": [
+  {
+   "rank": 1,
+   "name": "Plazenta-Therapeutika gegen Präeklampsie",
+   "category": "Familie",
+   "core_thesis": "Erstmals werden Medikamente am Menschen getestet, die bei Präeklampsie an der Plazenta und ihrer Durchblutung ansetzen, statt nur den Blutdruck zu senken oder das Kind früher zu holen.",
+   "why_now": "Zwei unabhängige Wirkprinzipien sind 2026 bei Schwangeren in der Klinik. DiaMedica meldete für DM199 (rekombinantes KLK1-Protein) in den höchsten Dosisgruppen (n=15) im Mittel 29,1 mmHg weniger systolischen Blutdruck, einen um 13,2 % niedrigeren Widerstandsindex der Gebärmutterarterien und keinen Übertritt zum Kind. Im November 2026 folgten erste Daten bei schwerer früher Wachstumsverzögerung des Fötus. Comanche Biopharma testet mit CBP-4888 eine siRNA gegen das Plazentaprotein sFlt1 an stationären Patientinnen und erhielt laut Endpoints im Januar 2026 weitere 40 Mio USD.",
+   "why_still_early": "Alle Daten stammen aus kleinen, überwiegend unkontrollierten Studien; ein Nachweis, dass Mütter oder Kinder tatsächlich profitieren, fehlt. Pharma meidet Studien an Schwangeren traditionell, deshalb arbeiten nur wenige kleine Firmen daran.",
+   "market_potential": "Präeklampsie betrifft laut WHO 3-8 % der Gebärenden. Allein in den USA verursachte sie laut einer Studie mit Daten von 2012 Kosten von 2,18 Mrd USD in den ersten 12 Monaten nach der Geburt. Eigene Schätzung: Bei rund 100.000 behandelten Frauen pro Jahr in USA und EU und 10.000 EUR je Therapie läge der Umsatz bei etwa 1 Mrd EUR jährlich; vor 2031 ist das eher als Unternehmens- und Lizenzwert denn als Umsatz realistisch.",
+   "timeframe": "2027-2032",
+   "early_signals": [
+    "DM199, Phase 2 Teil 1a: im Mittel -29,1 mmHg systolisch (n=15), Gefäßwiderstand -13,2 % (p=0,0003), keine schweren Nebenwirkungen gemeldet",
+    "DM199 bei Wachstumsverzögerung (24.11.2026): 9 von 10 Schwangerschaften dauerten länger als der historische Median; 12 Teilnehmerinnen, keine Kontrollgruppe",
+    "CBP-4888: Dosisfindungsstudie NCT07282171 bei früher Präeklampsie, im Mai 2026 als rekrutierend geführt; primärer Abschluss für März 2027 erwartet",
+    "Health Canada hat eine DM199-Studie mit rund 30 Patientinnen mit früher Präeklampsie genehmigt"
+   ],
+   "investment_angles": [
+    {"thesis": "Direkte Wirkstoffentwickler mit Daten an Schwangeren", "examples": "DiaMedica Therapeutics (Nasdaq: DMAC), Comanche Biopharma (privat)"},
+    {"thesis": "Begleitdiagnostik: Der sFlt-1-Wert ist Einschlusskriterium der Comanche-Studie, eine Therapie würde die Testnachfrage erhöhen", "examples": "Anbieter von sFlt-1/PlGF-Tests, z. B. Roche und Thermo Fisher"}
+   ],
+   "novelty_score": 90,
+   "growth_score": 86,
+   "main_risk": "Ein einziges schweres Sicherheitssignal bei Mutter oder Kind könnte das ganze Feld stoppen, und kontrollierte Studien könnten die frühen Effekte nicht bestätigen.",
+   "sources": [
+    {"label": "DiaMedica: Interimsdaten Präeklampsie", "url": "https://www.diamedica.com/investors/press-releases/detail/1706/diamedica-therapeutics-reports-positive-interim-phase-2"},
+    {"label": "DiaMedica: Q2 2026", "url": "https://www.diamedica.com/investors/press-releases/detail/1733/diamedica-therapeutics-reports-second-quarter-2026"},
+    {"label": "DiaMedica: Wachstumsverzögerung, Nov. 2026", "url": "https://www.businesswire.com/news/home/20261124037428/en/DiaMedica-Therapeutics-Reports-Topline-Interim-Phase-2-Results-from-First-Two-Cohorts-of-DM199-in-Early-Onset-Fetal-Growth-Restriction"},
+    {"label": "ClinicalTrials.gov NCT07282171", "url": "https://clinicaltrials.gov/study/NCT07282171"},
+    {"label": "Endpoints: Comanche 40 Mio USD", "url": "https://endpoints.news/comanche-gets-40m-more-to-test-its-preeclampsia-sirna/"},
+    {"label": "WHO: Präeklampsie", "url": "https://www.who.int/news-room/fact-sheets/detail/pre-eclampsia"},
+    {"label": "US-Kostenstudie", "url": "https://profiles.wustl.edu/en/publications/short-term-costs-of-preeclampsia-to-the-united-states-health-care/"}
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Protein-Raffination Seltener Erden",
+   "category": "Wildcard",
+   "core_thesis": "Das bakterielle Protein Lanmodulin trennt Dysprosium und Neodym in wenigen Schritten in Wasser; das könnte die Lösungsmittel-Raffination ersetzen, bei der China den Markt beherrscht (Pflicht-Slot 'Nische').",
+   "why_now": "Am 11. Dezember 2026 meldete Alta Resource Technologies den Betrieb einer Demonstrationsanlage, die aus Elektroschrott einzeln getrennte Neodym- und Dysprosiumoxide herstellt, dazu eine neue Runde unter Führung von AE Ventures. Im März 2026 erschien in Nature Chemical Biology ein Screening von 621 Lanmodulin-Varianten mit acht Selektivitätsprofilen, also ein Werkzeugkasten für maßgeschneiderte Trennproteine. Gleichzeitig steigt der Druck: China sperrte im Juli 2026 laut S&P Global Seltene-Erden-Exporte an 14 europäische Firmen.",
+   "why_still_early": "Die Anlage schafft laut einem Medienbericht nur etwa eine Tonne Oxid pro Jahr, und die Kosten im großen Maßstab sind unbewiesen. Außerhalb von Biochemie und Metallurgie ist der Ansatz kaum bekannt, und mit Alta treibt ihn bisher im Wesentlichen ein Unternehmen kommerziell voran.",
+   "market_potential": "Laut IEA hat sich die Nachfrage nach Magnet-Seltenerden seit 2015 verdoppelt und wächst bis 2030 um über 30 %; rund 91 % der Raffination liegen in China. Dysprosiumoxid notierte 2026 in Europa je nach Quelle und Zeitpunkt zwischen etwa 1.000 und 3.000 USD/kg. Eigene Schätzung: 300 t Dysprosiumoxid pro Jahr entsprächen bei diesen Preisen 0,3-0,9 Mrd USD Umsatz, Neodym und Terbium kämen hinzu. Die Schwelle von 500 Mio EUR ist nur bei schneller Skalierung und weiter hohen Preisen erreichbar.",
+   "timeframe": "2027-2032",
+   "early_signals": [
+    "Alta Plant 1 (Dezember 2026): Neodym- und Dysprosiumoxid nach Marktspezifikation aus Elektroschrott, laut Unternehmen",
+    "Nature Chemical Biology, März 2026: 621 Lanmodulin-Varianten gegen 15 Seltene Erden getestet",
+    "Joint Venture mit der US-Tochter von Korea Zinc geplant, kommerzielle Produktion aus Altmagneten bis 2027 angestrebt",
+    "Alta ist Partner in der letzten Phase des DARPA-Programms EMBER unter Leitung des Lawrence Livermore National Laboratory"
+   ],
+   "investment_angles": [
+    {"thesis": "Bio-basierte Trenntechnologie und Lizenzgeber", "examples": "Alta Resource Technologies (privat; Investoren u. a. AE Ventures, DCVC, Voyager)"},
+    {"thesis": "Industriepartner und Magnet-Recycling als Rohstoffquelle", "examples": "Korea Zinc, Mont Royal Resources (Studie zum Ashram-Projekt)"},
+    {"thesis": "Zulieferer: industrielle Proteinproduktion und Säulenmaterial", "examples": "Auftragsfermentierer und Hersteller von Chromatografie-Harzen"}
+   ],
+   "novelty_score": 93,
+   "growth_score": 80,
+   "main_risk": "Lockert China die Exporte, fallen die Preise außerhalb Chinas, und neue Raffinerien verlieren ihre Wirtschaftlichkeit, bevor sie skaliert sind.",
+   "sources": [
+    {"label": "Alta: Firmenmeldung Dez. 2026", "url": "https://finance.yahoo.com/technology/articles/alta-technologies-demonstrates-protein-based-155000742.html"},
+    {"label": "Nature Chemical Biology 2026", "url": "https://www.nature.com/articles/s41589-026-02176-3"},
+    {"label": "Nature 2023: Hans-Lanmodulin", "url": "https://www.nature.com/articles/s41586-023-05945-5"},
+    {"label": "Alta/DARPA EMBER", "url": "https://www.businesswire.com/news/home/20250806731436/en/Alta-Resource-Technologies-Advances-to-Final-Phase-of-DARPAs-EMBER-Program-for-Domestic-Critical-Minerals-as-Partner-of-Lawrence-Livermore-National-Lab-Led-Team"},
+    {"label": "Mont Royal/Alta", "url": "https://finance.yahoo.com/energy/articles/mont-royal-alta-assess-pathway-080000804.html"},
+    {"label": "Morning Overview: Anlagenkapazität", "url": "https://morningoverview.com/a-colorado-startup-turned-e-waste-into-rare-earth-magnet-materials-at-semi-commercial-scale/"},
+    {"label": "IEA: Seltene Erden", "url": "https://www.iea.org/reports/rare-earth-elements/executive-summary"},
+    {"label": "S&P Global: Exportsperre", "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/072426-china-bans-rare-earth-exports-to-14-european-companies"},
+    {"label": "Dysprosium: MMTA", "url": "https://mmta.co.uk/export-controls-fracture-ex-china-rare-earth-market/"},
+    {"label": "Dysprosium: Metalnomist", "url": "https://www.metalnomist.com/2026/07/europe-rare-earth-prices-hold-steady-as.html"}
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "Medikamente für die nächtliche Hirnreinigung",
+   "category": "Gesundheit",
+   "core_thesis": "Statt Alzheimer-Proteine mit Antikörpern anzugreifen, sollen Medikamente das körpereigene Reinigungssystem des Gehirns (glymphatisches System) im Schlaf verstärken.",
+   "why_now": "Im Januar 2026 berichtete ein Team um Applied Cognition in Nature Communications, dass das glymphatische System beim Menschen Amyloid-beta und Tau im Schlaf aus dem Gehirn ins Blut abtransportiert. Im März 2026 folgte ein Preprint mit ersten Interventionsdaten: Die Kombination ACX-02 (Dexmedetomidin plus Midodrin) steigerte die Ausschleusung gegenüber Placebo um 8,5 % (Aβ42/Aβ40) und 9,7 % (p-tau217) in einer Schlafphase von gut vier Stunden. Damit gibt es erste Hinweise, dass sich der Mechanismus beim Menschen per Medikament beeinflussen lässt.",
+   "why_still_early": "Die Studie umfasste laut Preprint nur 22 gesunde Teilnehmende, ist nicht begutachtet und firmenfinanziert; die p-Werte (0,024 und 0,049) sind knapp. Ob mehr Ausschleusung den geistigen Abbau bremst, ist völlig offen.",
+   "market_potential": "Der Markt für Alzheimer-Medikamente lag laut Grand View Research 2025 bei 10,9 Mrd USD; für die Antikörper Leqembi und Donanemab erwartet GlobalData 2030 zusammen rund 5,5 Mrd USD. Eigene Einschätzung: Ein vorbeugender, nicht-antikörperbasierter Ansatz könnte mehrere Milliarden erreichen, in fünf Jahren aber eher als Lizenz- oder Übernahmewert denn als Umsatz.",
+   "timeframe": "2028-2034",
+   "early_signals": [
+    "Nature Communications, Januar 2026: Abtransport von Amyloid-beta und Tau ins Blut beim Menschen beschrieben",
+    "medRxiv, März 2026: ACX-02 steigert die Ausschleusung um 8,5 % bzw. 9,7 % gegenüber Placebo",
+    "ClinicalTrials.gov NCT07432997: Crossover-Studie bei gesunden Älteren als abgeschlossen geführt",
+    "Applied Cognition meldete zuvor die erste kontinuierliche, nicht-invasive Messung der glymphatischen Funktion (Nature Biomedical Engineering)"
+   ],
+   "investment_angles": [
+    {"thesis": "Wirkstoffe zur glymphatischen Verstärkung, auch aus umgewidmeten Substanzen", "examples": "Applied Cognition (ACX-02, privat)"},
+    {"thesis": "Messgeräte und Biomarker als Grundlage jeder Zulassungsstudie", "examples": "Applied Cognition (Messgerät), Anbieter von p-tau217-Bluttests wie Fujirebio, Quanterix und C2N Diagnostics"}
+   ],
+   "novelty_score": 92,
+   "growth_score": 79,
+   "main_risk": "Der Effekt könnte klinisch bedeutungslos sein, und fast alle Daten stammen bisher von einem einzigen Unternehmen und seinem Umfeld.",
+   "sources": [
+    {"label": "Nature Communications 2026", "url": "https://www.nature.com/articles/s41467-026-68374-8"},
+    {"label": "medRxiv-Preprint ACX-02", "url": "https://www.medrxiv.org/content/10.64898/2026.03.10.26348048v1.full"},
+    {"label": "ClinicalTrials.gov NCT07432997", "url": "https://clinicaltrials.gov/study/NCT07432997"},
+    {"label": "Applied Cognition: Messgerät", "url": "https://www.biospace.com/press-releases/applied-cognition-publishes-first-in-human-study-of-glymphatic-function-in-nature-biomedical-engineering"},
+    {"label": "Grand View Research", "url": "https://www.grandviewresearch.com/market-trends/alzheimers-drug-market-intelligence-forecast-analysis"},
+    {"label": "GlobalData", "url": "https://www.globaldata.com/media/pharma/alzheimers-disease-market-reach-17-billion-8mm-2033-forecasts-globaldata/"}
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "Menstruationsblut als Heim-Diagnostik",
+   "category": "Consumer",
+   "core_thesis": "Eine bisher weggeworfene Probe wird zum monatlichen, schmerzfreien Gesundheitstest: erst HPV-Screening, dann Endometriose und Hormonstörungen.",
+   "why_now": "2026 erschien im BMJ eine Studie mit 3.068 Frauen in China: HPV-Tests aus einer Slipeinlage erkannten behandlungsbedürftige Zellveränderungen (CIN2+) mit 94,7 % Sensitivität, gegenüber 92,1 % bei der Abnahme durch Fachpersonal. In den USA rekrutiert Qvin seit Dezember 2025 für die Vergleichsstudie EQUIP mit 450 geplanten Teilnehmerinnen. In Europa will theblood aus Berlin Anfang 2027 einen ersten Test zu Fruchtbarkeit und PCOS ausliefern, und Diamens aus Österreich bereitet eine multizentrische Endometriose-Studie vor.",
+   "why_still_early": "Der HPV-Test von Qvin hat nach eigener Aussage noch keine US-Freigabe, und die EU-Regeln für Diagnostika nennen Menstruationsblut als Probenmaterial bisher nicht ausdrücklich. Die Finanzierungen sind noch klein, und das Thema ist gesellschaftlich tabuisiert.",
+   "market_potential": "Endometriose betrifft laut WHO rund 190 Millionen Frauen, die Diagnose dauert im Schnitt 4-12 Jahre. Eigene Schätzung: 10 Millionen Nutzerinnen mit einem Test pro Jahr zu 60 EUR ergäben 600 Mio EUR; das setzt Zulassungen und zumindest teilweise Kostenerstattung voraus.",
+   "timeframe": "2027-2031",
+   "early_signals": [
+    "BMJ 2026: 3.068 Frauen, 94,7 % Sensitivität für CIN2+ gegenüber 92,1 % bei klinischer Abnahme",
+    "Qvin EQUIP (NCT07281599): rekrutiert laut Firma seit Dezember 2025, 450 Teilnehmerinnen geplant",
+    "Xella Health (USA): 3,7 Mio USD Pre-Seed für eine Plattform aus Menstruations- und Venenblut",
+    "ROSE-Studie (Feinstein Institutes): 850.000 USD NIH-Preisgeld für einen nicht-invasiven Endometriose-Test"
+   ],
+   "investment_angles": [
+    {"thesis": "Test-Plattformen mit eigener Probenahme und klinischer Validierung", "examples": "Qvin (USA), theblood (Berlin), Diamens (Österreich), Xella Health (USA), NextGen Jane (USA)"},
+    {"thesis": "Strategische Partner: Hygienehersteller und Labordiagnostik", "examples": "Essity, Procter and Gamble, Roche, Hologic (mögliche Partner, keine bestätigten Deals)"}
+   ],
+   "novelty_score": 84,
+   "growth_score": 78,
+   "main_risk": "Vaginale HPV-Selbstabstriche sind bereits etabliert und könnten den ersten Massenmarkt besetzen, bevor Menstruationsblut-Tests zugelassen sind.",
+   "sources": [
+    {"label": "BMJ Group: HPV-Studie", "url": "https://bmjgroup.com/testing-menstrual-blood-for-hpv-could-be-robust-alternative-to-cervical-screening/"},
+    {"label": "ClinicalTrials.gov NCT07281599", "url": "https://clinicaltrials.gov/study/NCT07281599"},
+    {"label": "Qvin: Forschung", "url": "https://qvin.com/research"},
+    {"label": "EU Perspectives: theblood", "url": "https://euperspectives.eu/2026/10/menstrual-blood-test-womens-health-eu-regulation-funding/"},
+    {"label": "Femtech Insider: Diamens", "url": "https://femtechinsider.com/diamens-raises-funding-to-develop-menstrual-blood-based-endometriosis-diagnostic/"},
+    {"label": "Femtech-Finanzierungen (Xella)", "url": "https://newmarketpitch.com/blogs/news/femtech-funding-trends"},
+    {"label": "ROSE-Studie", "url": "https://www.selectscience.net/article/feinstein-institutes-rose-study-continues-to-advance-critical-endometriosis-diagnostic-test"},
+    {"label": "WHO: Endometriose", "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis"}
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "Versicherbarkeit von KI-Agenten",
+   "category": "B2B",
+   "core_thesis": "Während Versicherer KI-Schäden aus Standardpolicen ausschließen können, entsteht ein neuer B2B-Markt aus Prüfstandard, Zertifikat und Spezialpolice für KI-Agenten (Pflicht-Slot B2B).",
+   "why_now": "Seit Januar 2026 stehen US-Versicherern Standardklauseln von Verisk zur Verfügung, mit denen sie Schäden durch generative KI aus der Haftpflicht ausschließen können; im Juli 2026 wurde bekannt, dass Verisk auch Ausschlüsse für agentische KI prüft. In diese Lücke stößt AIUC: 40 Mio USD Series A unter Führung von Ribbit Capital im September 2026, Policen mit Limits bis 50 Mio USD und der Prüfstandard AIUC-1. Armilla bietet über Lloyd's-Syndikate Deckungen bis 25 Mio USD.",
+   "why_still_early": "Es gibt kaum Schadenhistorie, sodass Prämien weitgehend ohne belastbare Statistik kalkuliert werden. Die Ausschlüsse sind optional, und viele Unternehmen dürften ihre Deckungslücke noch nicht kennen. Von den fünf Trends ist dieser in Fachkreisen am weitesten bekannt, daher der niedrigste Neuartigkeitswert.",
+   "market_potential": "Deloitte erwartete für Versicherungen gegen KI-Risiken bis 2032 rund 4,7 Mrd USD Jahresprämie weltweit, bei etwa 80 % jährlichem Wachstum. Prüfung, Zertifizierung und laufende Überwachung kämen hinzu, ähnlich wie bei SOC-2-Audits in der IT-Sicherheit.",
+   "timeframe": "2026-2031",
+   "early_signals": [
+    "AIUC: 40 Mio USD Series A am 15.09.2026, insgesamt 55 Mio USD",
+    "AIUC-1: Zu den genannten Anwendern zählen ElevenLabs, UiPath, KPMG, Harvey und Cursor",
+    "Verisk-Klauseln CG 40 47, CG 40 48 und CG 35 08 (Ausgabe Januar 2026) zum Ausschluss generativer KI",
+    "Testudo: Start als Spezialzeichner im Januar 2026 mit Limits bis 9,25 Mio USD (Stand März, laut Marktübersichten)"
+   ],
+   "investment_angles": [
+    {"thesis": "Spezialzeichner und Zertifizierer für KI-Risiken", "examples": "AIUC, Armilla AI, Testudo, Klaimee, Mount"},
+    {"thesis": "Börsennotierte Risikoträger mit früher Datenbasis", "examples": "Beazley, Munich Re, Axis Capital"},
+    {"thesis": "Lücke in Europa: Prüfung und Police, abgestimmt auf EU-KI-Verordnung und neue Produkthaftungsrichtlinie", "examples": "Noch kein klarer Marktführer identifiziert; mögliche Akteure sind TÜV-Organisationen und Industrieversicherer"}
+   ],
+   "novelty_score": 74,
+   "growth_score": 87,
+   "main_risk": "Ein gleichzeitiger Fehler in einem weit verbreiteten Basismodell könnte sehr viele Policen auf einmal treffen und junge Anbieter überfordern.",
+   "sources": [
+    {"label": "AIUC: Series A", "url": "https://aiuc.com/updates/series-a-announcement"},
+    {"label": "Fintech Global: AIUC", "url": "https://fintech.global/2026/09/17/aiuc-raises-40m-to-police-risk-in-frontier-ai-agents/"},
+    {"label": "The Insurer: Verisk und agentische KI", "url": "https://www.theinsurer.com/ti/news/verisk-weighs-new-exclusions-for-agentic-ai-risks-2026-07-10/"},
+    {"label": "IndependentAgent: Verisk-Klauseln", "url": "https://www.independentagent.com/vu_resource/verisk-to-roll-out-new-general-liability-exclusions-for-generative-ai-exposures/"},
+    {"label": "Insurtech Analyst: Armilla", "url": "https://insurtechanalyst.com/2026/01/23/ai-insurtech-armilla-ai-secures-25m-funding-round/"},
+    {"label": "Marktübersicht: Testudo u. a.", "url": "https://agentinsured.eu/articles/ai-liability-insurance-market-map-2026"},
+    {"label": "Insurtech Digital: Deloitte-Prognose", "url": "https://insurtechdigital.com/news/deloitte-insurers-deploy-gen-ai-across-76-of-organisations"}
+   ]
+  }
+ ]
+}
